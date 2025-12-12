@@ -1,0 +1,45 @@
+.addTask{
+    border: none;
+    border-radius: 8px;
+    background-color: rgb(67, 81, 172);
+    color: white;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.mainTask{
+    max-width: 1280px;
+    margin: 0 auto;
+    text-align: center;
+}
+.taskTable{
+    width: 100%;
+    margin-top: 30px;
+}
+.actionButton{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.updateButton{
+    border: none;
+    border-radius: 8px;
+    background-color: rgb(20, 95, 25);
+    color: white;
+    padding: 10px;
+    cursor: pointer;
+}
+.deleteButton{
+    border: none;
+    border-radius: 8px;
+    background-color: rgb(177, 11, 11);
+    color: white;
+    padding: 10px;
+    cursor: pointer;
+}
+.noData{
+    margin-top: 30px;
+    font-size: 20px;
+    font-weight: 500;
+}
